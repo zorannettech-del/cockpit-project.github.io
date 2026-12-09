@@ -564,3 +564,13 @@ update-gaps:
     network data set up, also security issues Ubuntu has not fixed yet and
     fixes released upstream. Read only. English and German. Packages for
     Debian and Ubuntu from packages.azentrius.com.
+
+softether:
+  title: SoftEther VPN Manager
+  prerelease: true
+  source: https://github.com/zorannettech-del/cockpit-softether
+  issues: https://github.com
+  description: |
+    Web-based management interface for SoftEther VPN Server.
+    Manage virtual hubs, users, active sessions, and view server status and logs directly from Cockpit.
+
