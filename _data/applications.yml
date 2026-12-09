@@ -569,7 +569,7 @@ softether:
   title: SoftEther VPN Manager
   prerelease: true
   source: https://github.com/zorannettech-del/cockpit-softether
-  issues: https://github.com
+  issues: https://github.com/zorannettech-del/cockpit-softether/issues
   description: |
     Web-based management interface for SoftEther VPN Server.
     Manage virtual hubs, users, active sessions, and view server status and logs directly from Cockpit..
