@@ -572,5 +572,5 @@ softether:
   issues: https://github.com
   description: |
     Web-based management interface for SoftEther VPN Server.
-    Manage virtual hubs, users, active sessions, and view server status and logs directly from Cockpit.
+    Manage virtual hubs, users, active sessions, and view server status and logs directly from Cockpit..
 
